@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Seven minus one: the names of the seven houses of the Straits, their origin stories and concerns. Six names settled, and Kora kept open for the peoples and cultures still to come.">
+<title>Seven Minus One · The Names of the Houses · PMU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<style>
+
+/* VOICE: a family saga told by the house's own storytellers: warm, mischievous, epic in small doses.
+   IDEA: a merchant-house ledger that became an academy charter: shop sign, seal, register, scroll.
+   PICTURE: dawn over the southern sea; one boat; a 鲲 under the water whose shadow turns into 鹏 wings in the clouds.
+   COLOUR and TYPE: dawn 霞 amber, snow 雪 steel, deep 南溟 teal, cinnabar seal red on bright paper; PMU stack (Playfair, Cormorant, JetBrains Mono, Noto Serif SC) plus 中山篆 for seals.
+   LAYOUT: one reading column, outcome first; cards and stamped panels for names and people; marginalia last. */
+@font-face{font-family:"ZSSeal";src:url(data:font/woff2;base64,d09GMgABAAAAABr8AAwAAAAAKvQAABqrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgRwIBBEICswMuU4BNgIkAyILIAAEIAWENAcgG8UgIxGmhe6E5C8SbNNkDx8rVlTUBd8rGKYpGKbvyzctdE95hCSzw9Om/pO74zjs0BhJgRDRAoFYDU1KlISYQMTbxisWr1isojLxri6b/99Ou//bqQVluo5gUOZKPAUGUvxq7f/N07FAJEl/ECZso8x0ZI/tPj2zey8vPAL4sFCVH3P6JV3lq/RkCBQCpd8OlGZmAcAwDMclsq/JVWDHLScFSj/kd4DAsATn/f/3c3We99sQkRB3SGRCpZT73/RyUUliMz0dk9gn3lCNj7SFRCo/NXpZhQShkNEpQ59PiH4zawjuDSJLec5KfXTx2wUAgZ/BYUACgFaiIgBAOmwGK4AB2sMAIgEBHr1ocHZXnaMGnM+q25FN7fv3EbhGaGEeAAACTEGJXiZVCyKTY5QpQSgQYPlcEGCpdAiz6nIW5ex3Z7kLCxpK60qPzsrqO7vq1LD/tjM7sicmABSpOL31xNCJimMvHztxeMe+3fvKR99YXNhZOufH6lLvOwCCl06N5gMHnJgA00YiIA9adAEg4GXCKwAMdUJfCmBAAmhyLgAZtsEBBOBLMV8iF2yXchxz58UKWX7KwUEZ31fp78vjKaVc2pHF7xPqnBJWLIwSCJgDPB7DF8ZEZZbx+EIDT1LO43GXCSRCkUgoZfnRsecW+onohcmQNCuzbeoai17tvQaquAkbvR6gIwTNXMdqb8kUwJUrM9jbo06GZstUkGxRQlRBD1cAHfRsasjzpriBMozK7/r66jfWMTXrFXJWF08B3L65Ibc5/Rp3FKb9csV3jZabx4Q7pIPbpk6Zhv+Cuu6OOZQ4ewtQuFapbhDB9INmvs9LplTIJiN43UwgjRN2CyoithzT5udBmqZI88pgUa7B+kTS4aMzw/Z64XDTPLWBSXHS3FI+AUrRyQzA7TPnYJmRe37qlnDbjIOFGZi2k03mkayzqaU8bxsAiluni1pS0D2NVV9SbsH49qIhNLPioO13KJ4dLbxdStEB/KyhWeavFwUgb+a5Rje49kHWizevK156a/mIKU9nULRw/dqEEUuX5VL9eV03RQYD/9Ly8q8PtopmrsSxAJQ8PeZWAkFxVBsZWu0yPTS85v1NZwaTUlAsiqAuFLSiUpY4ac+0N96wdI3KFnJtS3cdkzERp9RRoSyo5EwP2Zy5DEkLVGSCJM/M8NeAd4+mEX3o8xxFPRLBe1sVNo6oC3elm/XS8vju/W0e3P7HdC0zq394kRR/9ZsyMIDLtOpXlQ0zt/ozFfXUejGRaG5lM7eGWd2u2qSuN7J+Xwg2zH17i+WLQkQo5UlfhNt5tc7GhHK9xVTQitusPce/TPmYaTUyHbC8uUXlO1jbqmq+nefVLgAaH36v3AS08Lt8MGrmwK2GSm752R+nT2+ZIty6np9dnPu+PsOUFLcCptUMRLheVRlK1DJFjorrEvTTxQAp4cZnYRImUkrJ5sYqdzIjM+XsQRnNQ/VUDz/KF+tKg/tAtQPcIUh2epFCIg6mNleF2/5zfOZ4oWh9M+XUVzmgIjB9NrvC4jMGFTXoh/75RmcPoI2n2CYdFe23seQnNnKasf1itJjsHveXDb+JUwIqDXmbQmu9z3eOuQUkc6bP5E0lvAy1J5CabzEp5YDpYIAc4QIKKufIDYwz5oToNx4hy7gYhP3FR26GKuqK4j5LtY6AlQIoQd+yEqZlCtgjHCfsde7pNDVUxiKmkuVe7YkCzDd/fZCYsr3M7VQ654SDfr0/2ZZB27PRU7/yY9UJYRvFruGRk9yMz+v65Xu/X9+i4drDJUw8tbtVXrdMMbkskGO6z009wCQTll7wVP27W5EY0GJQ6cP0pOGU4+VxM9f4XxlmNFyDaUysW321m9bT+1lYceCk6gEW6xeOKffZt+z4mLdBumMfF3U5z6jt6t10OHRsZrtwYnK5qVJr3t52mOWfX/cxH9uhs+fbp9NT+ck5re5oigfISYOFoC1bBazPYGw5z3j97dzwGpIC0GuXZdNLWZczVmO6OPMui6FhZoaXGyLMTuYCFr/73iVkWr7eFptPNy+kkHTmZl8mXC78WNuw55l6bztpb37Z8LleWGA6Nxuzt2/2FGeN1J0NrSh52fZDeGP1aUDb+EwKEFOTHT1bpk6fm6SL4XRMaHiaZKGlMiR8dNM8LBPdvrISS1kkWYr5nhnmJLAI3jHjpzEd4+ZiZv+rJzMwsVisU0nY1bQSvvVXKiTLP2AKxcy+KchN64gbctce6Aet3/i4Agkvy7btltwMzXOmeTM3q8yr76iRqwGSwk8KaMogBfhcEOlfoxUVa268i/5zP1L3TddJr/h2KZlu0Vm/UEE5yR1BVs87rTMdXfiJ0txKpqbQEB80qsCGnApKXLrPrJT//xSmfZwVRa23WR8P62mv1jsrziJIDP9lza3arbLxbu7VP967E1d46gh/Fin7NNT+dZjSMCWl0sHFIOw3Vv3ibENFurChaAb0no66lutiW2AlAo3qTpWsM2UeqcakIzwuABFf+fZ6ik4Suc14qWtkeKbjr5hGyLVAIKjElYGMqbhO8nLSeBoBuDlpj4rS3B4xbeIqwxBFpk2xiD4vOoL7grDc0X/tnG7eiU5w/F/nOvIMGsR4rOt34+4db8cGT6sOxVNgn7gNuWnJ9IROPlVc8XsYmmm1u850wC1oDe8NkePGU8eWY5YGsapV6QfbPiL+Jvq4FeeyURgN1raBaqbHP7hAzpKZnZOG9B+nbrstg5VoBqC2YdkurHSo+cvXZlOnD/ja6l6vXRq/T5bcrIh+9001VCJ3jTxBa0wPDy9XOlmWPd2Qa/0HAOjZvSIyfI6cYe03cbQzv3klOxH3yRHrMlON/7R76vXIe8w1MT4zK16Sr2PVCXMWTF0kZvWt3zKm3Eap3+gZzO+kIbfZVav9hmWX4uheSzWmTp+KNeXjwvCG7w4kcoQ9z/I3mArChGM3mFWWf7n29BA54BnA/qtFUUw0QX+h5X2M1wGR55HLGlm0v7DgKXInVA4IR9xe4imnB9oySEv7neXlSpxNCbfZmdLp+9Dckur7S11MNzXcgg15MPedlVhvL400nvja69i++ZRrzTSpDMbr7+dUoChq7xCCXOZ2srnZj91Jbk9BQdH4zDQNo6vtd5Y7wlJpNJs66ohL3zsP6b8CHCuBpoRKbDokWQbYLTGVuC2/ODPcaEGwGNPJ1QxsdmZoU4cKJmx85o1TU56nElqK3tab3BS8ERnlM1bM8zykKAq7ATwLb4xlTKls5XnO3OELzRxJ6/wr6NBw0JB+BzY+Gt5ZzlqN+geUx1w3gAK0IJBjeoj10Eh9g6SGG0Ispdb73siGUndvfYapvLs8P6cmekzZXDY1CQimd5yUirn4+SnKR/clG7z8umcq6WtxbM5+LXvWKxcs5ROk6CN32tTuT8BtNEJukffUbwj+93G2sXncLjW3HgCD5eumhFYkYgOgaGaG5NRa+ouH/kGRMJ1+XcB27Tj+lHcD4I5EtmhAHm8gJxpMnOW7xhpSscgdHK2eCIu1NwTAqNZDdJsUZkzc2gmmRQatgWiWIk1kkJva47rVmVDCYvX9blcynn87RBxt1HDU3d+ECgloMNbJqGyWThswXo30CnWNFHOHsNKG73KQk8WVZgKBob7Ey98gleMXOzs9SN7MViVmOgpwpXKwulkJTeUmkfSPYBSUnEWfZGflFw+Gzvgr0y0gkgmLsRm22+YYYSoKk5YM/kr1ATvOwk3z3LOtG+N2TOXjqSDbO0btdb1unqNa+Ajav/rJ2fUpUZqn7Y1qzDN3ALgTWnOLAJppQuUupPsJFVGFzmcrdDRqoOfgdVeaNT+Gjal7qUo+xLFPEuT7uj/siqOrxtXXHJTWXCAMrVaZkLje+I8t75ZdDTkaxgL0Bpq64IIcTMxLXJrhBAX2LxwACgVvfnXz11V+qW4VokzFSy8goP/sAUn0zIRfiain1i6D3tsrG2ujadAnlA5DdNlK7kYUQmMbxfFHhBIsIgCwoX7VbrNHpwtGSUdDcyIgCeUiD2/DRhurs0ruqPO4jv1LuPEzV5VGdL4XEWd4BmBXK8UzExwWYcDI5CsxbExkEoH6s6cwBU9SQzVqZqNu7T215/A1Bx7IFWMSy6JbVM+e9miFSMENpLcSuM6HiOHxnj49kyhsLjmgqbr07MdbhSSk4qpKONxAAJ/+tOCoMzWO1RFc7uvNgrsrnJTc0sfqyLr70ba8TGidqaUVmCy80VBe6eP6i/f19yl9XvzFaeew4szggViZtPP+ITOI+y1BisD4QqFt3zQbUUxYa/kOnjh4Pafqp2xcTC4whUekkyzSZ2L17h/0h1/ltqUI/G2HONmXb6TJP/t+eHiXWfkDziNq0e4c9MVHl3VB8qJTwuLAczFTqg2K0QjGgEFa8PiJgJYZefXpYrVmVeX4ycsq+AEt9OQrS1YTmkJTZqWOS4QFsWcf+oh4iwcHksIf/v4PZGYUiIcMgOPgpMImuayet6Btztxbb/zuz66rbnhtJaFJ26pkopwax+YeyuhPodv8h3eXRvhtbx6h2jEQMXwuegTecVupuS/bYFrcwNsBLdPt89KAWr169sDtsyrwCS3MqVGWrCE1Mx3TKs20OVSo3vvAR8RbMtiRFP757y+AHN3pVNAs0xb5N2XuvnWU9gdLa+pfW4UNJauU/ttdJPkrGCokkoM/QY+uLwmlt1PlfhfOrxpVQPb8fx+P4dt5VnIu+HXesainstWSeahCMaezpoE2Ag09Uyk+ECFQm18RqOKLqZ1EK3FaUEac/uESyTllg1NrKLwJ/8Av8XstUXzRLKHe2BVpo4Hp7FgNeepdETRlp34YRlEHJU+H99jDpyfNS9NMzqG699VLPczwk11WzRvqiGfIRBYqUKH4P/0xAKt4481F/BMdVk1J6IMDN/aXk7Rab0icFKJ/R38yKlQWcpedOhkxuCKSKKayLGV6NopNFezkkYv8YCXrvylyPwgMjnENHu8OfcIZy2JSomG7n3jRmN+mN4d5dBNvXmfgkVU3lh3WYPUbfxx+5c0mcYifBHJ5iObmop5dFM4ZLUAcX6p/eA9JB8s+a8UySqyIDU8Lvs0QHZ7qrTWFRFh5XQsvpLj5Vmi2lO9DiNUkvPzYq6O4nEoMHY/MZrMT0VKBPxee3PZGOzN2OVg83fnXy8c7wmM5itRVd+zL4q69h9Ay0eVy12QBhp2Y8xb40kSEmTVGivwxxONPJ4Y94eILI59BaZpuBLgPVC+1+sQZf/cYSGrZ42HKiokveVzMGq6/PPLoJ3Xe778u7PDc95kMz/p1wNuxyadnBuxUk8KIMw/EHaRgoPPTuPX9CVX9v9kRh+FnKq5yYcE0Rk6HswqsOaNjrf50okcikLr64Cl4ugt0iyHMQivIiEh3uIIQQ1k8SjXkFfcsmK9TqWufs5LrJAZF6bOndnXDE7tojHIrTmZNJ1zcbaw7sG9KN5o7b1tUYnfULO0s5uWabXLBc8PZN++u15KU3HbO6/3Av46fA1OgfcbHzt2p4I3ptJWwbVfLds2kHDEUFRbg3POFn7ieVHIolEwRgQvKj7x6eqEzKGZKTkWSVFEvlT+cJA7JFQ7yJPb67uadi2JIij59pG+JZ+fpDH2zYDrD47OKiHjD248+lsSIFDK21k+yLKf3LVWsr83AtZf1Z/7Pk5Xsjt7grzyn5GXk+C4YamvddWkJowio/d7qKa95NW3fjkbDQJ0lUZm6eeincEnuusOJfnU+ZFlQz3pOzw83jUK/Uu+6448D6voaI6L9clPqJd3B3pr/Beah2PAUTl4O/3pLZhllEW0LlFjD/P0LxFtA1RP85RdhbrnSHd6tGDRJ+t6c991vb/nOsml8Ej9Qts58S8gNjV6a1DDwGCBxCUZYg4ND0Wth5nCFFSiMPVdfHRVSNk4GGWyk0ozF4sVXEnyjhXa/zLDusLQ4D6U6eOjP0Jgmycr8Ag0QT2/hDsO88ioaSEtJSmtzlvz88951Zw5Elh84+5IS7BWQwbmDqSpzaAtULRn/pqhnTaMR5oVlO/kTBw6dhkAyMqciIcxrqbS5T+/dXnDW9bX0td+yvqwdPdjJ+pBy4fuOyNwCv/PU7fBMGhL8znQIHQtTuNev5WRL2wkARZNOrVj+eGX2oRJyzv6Xzin2Fd2EsuCdOZf0l78dqljtda2ab1hsZDta5CkUfnPzjeW+65m1Uvn4qk16C0HLdc9LLvZTXCMw7jUJusUb0UV0Tpjj+4JSX6hrkOarFnHSCV+shU7S5r3cIf6h7ZAmVVgCS/AnCaRvJ893WO7j1L2gzTMEgwH0dqZcbd6T22XnEqUsAfYn7M5h88Rn9XtrroRoXnldVuPbIGR/2RX9Q9soHTi62moh1b/Vy6bSCH5PwwyoMa6uv72xqPNnvTLK2rmHCJ5bheXzB/PIGkX35BsMn0iHmUScvWq3/9AlEL/p5TVNEbaFcdo0//KACPXQy5ySLK5lbXqQ5QNy5Y8MufVkaOa24EpVjY+T76kvUxdr7YbyQs34rI+iK1yJlF/s2z+14t0iItEyTcdigpeYcfyv8Kb8XOQ9z0X3vle28KK9fWwXyBpusY43h+HSoliaK03qu6nAp2GuKi9kDZHntgdY2ebPV+YPQJgjESFIQhVwG+Lk+Q5TmOlxrnuYOaW4doUu5BsoyBqAftIkgpSp8KPviwuTSd8NMncX7JeGV/2xm4qyMnHb1iyA3OcPPFUpVf3X2izRKNAqVZBcJKrSJTopPKq35LAW6BAXSVZlA3lK/GQLWG36i07Gddx6ByrZsWY+tYbcog2WdLiJ1EaOeW5T/sr/2cjUBfRp39U1mds5GAt0LnKbgtiwYXm0wmGWJRW/uAq2JB5uQA6Wx8hlmenZG1cXNskgKAQ7KJI8PolgbtjiL82O5qQjhCERKVAyrrzxXbt597ipfhY5KUtOiDvsCaYRZkJQKvaES1HmMlApNp0qG+fYKFseQOmSqWUNHb2ehwSX9oatLYtJedZ0F4rra979Z0fm+CGz6tnvd7dW5AongrZVXxjZ01NtD7EABDJXO6LYAOh0sufZey6CF6rzRAoptGKtMD49qcAxpTjht4TLyeNgSDVyZ4VFzqJSG8JkUZSGuGk9v6VGrq+t6LBXqyREfLk+/6V9xkEw8MGHLT8IO4rhvQsE0ff98PVHcDEfZEDA1u10lvrWChkuQ0ZzF5rgZjDuBsCTUIDMyNFFFoKm4PwnlifRB+IK7FkvNWhH32CuJFxuRsinVaXe5WufTdjVBJcVid0EYbffMXKe/qilsJUDMfeFpvyYR5nBFrBeUd6BDWN1L1EkQKqbm27/mF4ck6qv+UWeEdHwgAkuLn8XntklMQin/oMpeYglgGGySlvENSxB5m2t/5nEdFWffN2IF4DkRG+da71mpIhakaQ9f//R8TAL+JTkhCsmWZ1VnFpuqKvHYtJ4wknZW1Fen6Rc+CRyx9DGlw+qVGeq3veV6SFJ5lj4HKOrR9B1/V1xunqqAe6/Y0zrSouOtpiFXoWr1diWW7MgL/OGLEF5npd/Afe0SVFMTKNNpToVcrUq/MykaWd+HBRkG5Mie0E/Mwn5lZZ44/BGCaj6+5vBHBmBEHcltxkEBJANIhHpJIkSbev7BaJ3ta1qyk+3I0sbRZ9xHdERrPDbT0kI/f/p8FPuSF79RqGwEMGlssGwqWigC1KgsrCIN4vTSXSaJSwng/bSML3Qng6eA+TNyiwJCQBFIANmIsJndMtzAgXfjGuETWeMWS9vFkl5GS79x9Gv2bQo+kIfLiDRiqlIM3aFe1UnkDkkamB7BsNynGql/NzsdHcDz/DShqk5InAt5I31UBuIuyT6cfN+wZTQE78f8KriVaTr6vgu1YYIkvv7JQFdbTuMQtCNkhU1k71f/OAcNicThKT+QqfX82ED+Y0iRErRLitoo0LbtlbHXkW5XrEWUT0CTQf6iQu4kuJQh+mvnzQ+yfTKQMHtDXEQ5rb8fW2N9NN9ROsnzuRkdXWpWPrP8+UOBSieW2kzJ8we/9ePtwri395oQNDd8te1xqkNbxe4PwUDVz5I1lSXiSX6g5biIwM9i4vZmn2W1vMifhEjnkQDFyZHTmFSTkEMPVBicEEESHIYY42L7mXLNuhA1IuC2TNVkyEJlRizoCeST0JfDCRQgWgKAi5DCV06E9SJneSwMRl4yZLJrIAvhqTZRfAZqU2vAT0BFKJQoMytoInkequsKERawNikdAaaCYGXMogBgqQCQhhGGEMgBD6yYGQ2iXXQsoDAYhFDVg2pXTn+YwIKZ3DGp+AUYoWfc8WaSwKzhBnKKm62w+MrIiOaGlvdnf2L+lxtbbmkz6N9Qm12+AShp5q+/4pP+mb7nZh8b2mGGoHFe+SrFXfOjeWc100TIJWuHxOXfk4tXdt04cD7+r3bH4lduP/hg28yl2TMCbr5q2S2PCwNCDPryMMBRCe5SEH2xnkZkqjGXmDClsDIgIYDo4zpydmu69uJ98kXZE2MAbS+ANZu6OC7q5La+hyNxyP787vF+1MKz4Ol/wIApRM96DauBD9NVPkdp4GfJ5b4FZugcqLZSjw5Oh3f93gX1E5Uu4STYNCEv3O40fMzehfPh8xEvU+xGzyfaLAfu6FpYnHpOBr8PNHpF6yHvhMH0RM8BZITBf6LKwEE4HumdrJ0b6Vo6i80Dz8DAIAvDK8Owbhfbjn2Aqj/3YV3EKJ/u0oUCwJAaP89BkqImU2QEOkmr0wItgA1fgal4CfwM1S6RaiFQbAx4Dk0fRd8IUlWJyI8N8Qz5gTb68xigWqOErjFHgCfsd4AKWs1IMJ+A1aQq4EQ1F4DSdHrRPWd3maOVvO1a1SvQSeVcNUi/JyBztA0MC2Bs3WhTi0EKs+gLnTsKLKeoQWQEWO0gQgWLftV7KmjBWu9vBa7xbdGLEZqChK+M3WpkjwYOgBbs0BwMqgeRdkAFVu1OWYFtia16gCxLU68JBotTYoSbunc8ZxXi6dqFajVOGQCnKXYqEyUmQm1GITxcCcwq0czi9vcBSOVggCYy0Gwq2DzapeikKJOiO0R1boSY5VUQnekJCWT2Ixi6M0YhJPEE1KBQ7GDMPFmkRPYq7+JEQMAAAA=) format("woff2");font-display:swap}
+:root{
+  --paper:#f7f3ea;--paper2:#efe8da;--card:#fcfaf5;--ink:#1d2426;--ink2:#343d41;--dim:#4f585c;--hair:#dcd3c2;
+  --sea:#1d5361;--sea2:#d3e3e4;--sea3:#2f7383;
+  --cin:#a7322a;--cin2:#f3dcd6;
+  --xia:#b8613f;--xia2:#f6e0d2;
+  --xue:#4f7189;--xue2:#dfe8ef;
+  --gold:#8f6d2c;--gold2:#efe4c8;
+  --jade:#4e7d62;--jade2:#dbe9df;
+  --serif:"Cormorant Garamond","Times New Roman",Times,serif;
+  --display:"Playfair Display","Times New Roman",serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --zh:"Noto Serif SC","Songti SC","STSong",serif;
+  --seal:"ZSSeal","Noto Serif SC",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:21px;line-height:1.62;font-weight:500;overflow-x:clip}
+a{color:var(--sea);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--cin)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--xia);outline-offset:3px}
+em,i{font-style:italic}
+b,strong{font-weight:700}
+.zh{font-family:var(--zh);font-weight:500;font-style:normal}
+.py{font-style:italic;color:var(--ink2)}
+.mono{font-family:var(--mono)}
+.w{width:min(760px,calc(100% - 36px));margin-inline:auto}
+.wide{width:min(1100px,calc(100% - 36px));margin-inline:auto}
+p{margin-bottom:1.05em}
+
+/* masthead */
+.mast{background:var(--sea);color:#f4efe4}
+.mast .wide{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;min-height:54px;padding:8px 0}
+.mast a{color:#f4efe4;text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.mast a:hover{color:#f6c9ae}
+.mast span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#cfe0e1}
+
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:min(92svh,860px);display:flex;align-items:flex-start;border-bottom:6px solid var(--cin)}
+.hero-art{position:absolute;inset:0;z-index:0}
+.hero-art svg{width:100%;height:100%;display:block}
+.hero .w{position:relative;z-index:2;padding:clamp(40px,7vw,80px) 0 clamp(260px,34vw,330px)}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2)}
+.label{font-style:italic;font-size:17px;color:var(--xia);margin-top:8px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(50px,11vw,104px);line-height:.94;letter-spacing:-.02em;margin-top:22px;color:var(--ink)}
+h1 .it{display:block;font-weight:400;font-style:italic;color:var(--sea);font-size:.56em;line-height:1.1;margin-top:10px;letter-spacing:-.01em}
+.deck{font-size:clamp(21px,3vw,26px);line-height:1.42;margin-top:22px;max-width:30em;color:var(--ink2)}
+.byline{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-top:22px;display:flex;gap:6px 16px;flex-wrap:wrap}
+.by{display:inline-block;padding:2px 9px;border-radius:20px;background:#a85d86;color:#fff;letter-spacing:.08em}
+.stamps{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;align-items:flex-end}
+.stamp{background:var(--cin);color:#fbefe8;font-family:var(--seal);border-radius:5px;box-shadow:inset 0 0 0 3px var(--cin),inset 0 0 0 5px #f2d8cf;display:grid;place-content:center;gap:2px 4px;flex:none;line-height:1}
+.stamp i{font-style:normal;display:block;text-align:center}
+.stamp.s2{width:58px;height:96px;font-size:36px;grid-template-columns:1fr}
+.stamp.s4{width:96px;height:96px;font-size:34px;grid-template-columns:1fr 1fr}
+.stamp-cap{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);text-align:center;margin-top:6px}
+
+/* opening quote */
+.open-q{background:var(--paper2);border-bottom:1px solid var(--hair);padding:44px 0}
+.open-q .wide{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:44px;align-items:center}
+.open-q blockquote{font-family:var(--display);font-style:italic;font-size:clamp(26px,3.6vw,38px);line-height:1.3;color:var(--sea)}
+.open-q cite{display:block;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cin);margin-top:14px}
+.open-q aside{border-left:2px solid var(--xia);padding-left:20px;font-size:18px;line-height:1.55;color:var(--ink2)}
+
+/* section nav */
+.secnav{padding:22px 0 6px}
+.secnav .wide{display:flex;flex-wrap:wrap;gap:8px}
+.secnav a{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink2);border:1px solid var(--hair);background:var(--card);padding:8px 12px;border-radius:30px;min-height:36px;display:inline-flex;align-items:center}
+.secnav a:hover{border-color:var(--sea);color:var(--sea)}
+
+/* acts and chapters */
+.act{padding:70px 0 10px}
+.act-band{display:flex;align-items:baseline;gap:10px 16px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:12px;margin-bottom:6px}
+.act-band .no{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--cin)}
+.act-band .nm{font-family:var(--display);font-style:italic;font-size:22px;color:var(--ink2)}
+.ch{padding:40px 0 6px}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--xia);margin-bottom:10px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,6.4vw,54px);line-height:1.05;letter-spacing:-.01em;margin-bottom:22px}
+h2 .zh{font-size:.72em;color:var(--cin);margin-left:.15em}
+h3{font-family:var(--display);font-weight:700;font-size:clamp(24px,3.6vw,30px);line-height:1.15;margin:30px 0 12px}
+.drop::first-letter{font-family:var(--display);float:left;font-size:4.2em;line-height:.8;padding:8px 10px 0 0;color:var(--cin)}
+.big{font-size:clamp(23px,3.4vw,27px);line-height:1.45}
+.pull{margin:32px 0;padding:6px 0 6px 22px;border-left:4px solid var(--cin);font-family:var(--display);font-style:italic;font-size:clamp(24px,3.6vw,32px);line-height:1.32;color:var(--sea)}
+.pull small{display:block;font-family:var(--mono);font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:10px}
+.lw{background:var(--xia2);border-left:3px solid var(--xia);padding:14px 18px;margin:24px 0;font-size:19px}
+.lw .who{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--xia);margin-bottom:4px}
+.scene{background:var(--card);border:1px solid var(--hair);padding:26px clamp(18px,4vw,32px) 10px;margin:28px 0;position:relative}
+.scene::before{content:attr(data-t);position:absolute;top:-11px;left:18px;background:var(--paper);padding:0 8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cin)}
+.tellings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 26px}
+.tell{background:var(--sea2);padding:18px 18px 8px;border-top:3px solid var(--sea)}
+.tell .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);margin-bottom:6px}
+.tell p{font-size:18px;line-height:1.5}
+
+/* canon card */
+.canon{background:var(--card);border:1px solid var(--hair);border-top:6px solid var(--cin);padding:clamp(20px,4vw,34px);margin:10px 0 20px}
+.canon .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cin)}
+.chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px}
+.tier{background:var(--paper);border:1px solid var(--hair);padding:18px 16px 14px;position:relative}
+.tier .n{font-family:var(--display);font-style:italic;font-size:30px;color:var(--gold);line-height:1}
+.tier .nm{font-family:var(--zh);font-weight:700;font-size:clamp(24px,3.4vw,30px);line-height:1.2;margin:8px 0 4px;color:var(--ink)}
+.tier.t3 .nm{font-size:clamp(21px,2.8vw,25px)}
+.tier .nm,.namecard .big-zh{word-break:keep-all}
+.tier .p{font-style:italic;font-size:17px;color:var(--ink2)}
+.tier .e{font-size:16.5px;line-height:1.45;margin-top:8px}
+.facts{border-top:1px solid var(--hair)}
+.fact{display:grid;grid-template-columns:minmax(120px,.42fr) minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--hair);font-size:18px;line-height:1.45}
+.fact .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding-top:4px}
+
+/* cast diagram */
+.fig{margin:26px 0;background:var(--card);border:1px solid var(--hair);padding:12px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .cap{font-size:16px;line-height:1.5;color:var(--ink2);padding:8px 6px 2px;font-style:italic}
+
+/* founder cards */
+.cards{display:grid;gap:18px;margin:20px 0}
+.fc{background:var(--card);border:1px solid var(--hair);border-left:6px solid var(--c,var(--sea));padding:24px clamp(18px,4vw,30px) 14px}
+.fc .top{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.fc .zhn{font-family:var(--zh);font-weight:700;font-size:clamp(30px,5vw,40px);line-height:1.1;color:var(--c,var(--sea))}
+.fc .en{font-family:var(--display);font-style:italic;font-size:22px;color:var(--ink2)}
+.fc .role{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:6px 0 12px}
+.fc .hook{font-family:var(--display);font-size:clamp(21px,3vw,25px);line-height:1.3;margin-bottom:12px}
+.attrs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.attr{background:var(--paper);padding:10px 12px;font-size:16.5px;line-height:1.35}
+.attr .k{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--c,var(--sea));margin-bottom:3px}
+details{margin:8px 0 6px}
+summary{cursor:pointer;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--c,var(--sea));padding:10px 0;min-height:44px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-block;width:20px;font-size:16px}
+details[open] summary::before{content:"–"}
+details .more{padding:4px 0 8px}
+
+/* names */
+.namecard{background:var(--card);border:1px solid var(--hair);margin:24px 0;display:grid;grid-template-columns:120px minmax(0,1fr);gap:0}
+.namecard .seal-col{background:var(--paper2);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:22px 8px;gap:8px;border-right:1px solid var(--hair)}
+.namecard .body{padding:22px clamp(16px,4vw,28px) 10px}
+.namecard .tierlab{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.namecard .big-zh{font-family:var(--zh);font-weight:700;font-size:clamp(30px,5vw,42px);line-height:1.15;margin:6px 0 2px}
+.namecard .gloss{font-style:italic;color:var(--ink2);margin-bottom:12px}
+.parts{display:grid;gap:8px;margin:14px 0 16px}
+.part{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:baseline;border-bottom:1px dotted var(--hair);padding-bottom:8px;font-size:18px;line-height:1.45}
+.part .c{font-family:var(--zh);font-weight:700;font-size:28px;color:var(--cin);line-height:1}
+.arc{margin:30px 0;background:var(--sea);color:#f3efe5;padding:clamp(22px,4vw,36px)}
+.arc .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#f6c9ae}
+.arc .line{font-family:var(--zh);font-size:clamp(22px,3.6vw,30px);line-height:1.5;margin:10px 0 18px}
+.arc-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.arc-steps div{border-top:2px solid #f6c9ae;padding-top:10px;font-size:17px;line-height:1.45}
+.arc-steps b{font-family:var(--zh);font-size:20px;display:block;margin-bottom:4px}
+.xici{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0}
+.xici span{font-family:var(--zh);font-size:19px;background:var(--gold2);padding:6px 12px;border-radius:30px}
+.xici i{font-style:normal;color:var(--gold)}
+.prec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.pc{background:var(--card);border:1px solid var(--hair);padding:18px 18px 6px}
+.pc .when{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.pc h4{font-family:var(--display);font-size:21px;line-height:1.2;margin:6px 0 8px}
+.pc p{font-size:17px;line-height:1.5}
+.pc .hk{font-style:italic;color:var(--sea)}
+
+/* marginalia */
+.margin{background:var(--paper2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin-top:60px;padding:10px 0 40px}
+.mnote{background:var(--card);border:1px solid var(--hair);padding:22px clamp(18px,4vw,28px) 8px;margin:18px 0}
+.mnote .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#a85d86;margin-bottom:6px}
+.mnote h3{margin-top:0}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.door{background:var(--card);border:1px solid var(--hair);border-top:3px solid var(--jade);padding:16px 18px 6px}
+.door h4{font-family:var(--display);font-size:20px;line-height:1.2;margin-bottom:6px}
+.door p{font-size:17px;line-height:1.5}
+
+/* making */
+.making{padding:10px 0 50px}
+.trail{border-left:2px solid var(--hair);margin:20px 0 10px 8px;padding-left:22px}
+.step{position:relative;padding:0 0 22px}
+.step::before{content:"";position:absolute;left:-30px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--xia)}
+.step .t{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.step q{display:block;font-family:var(--display);font-style:italic;font-size:21px;line-height:1.38;color:var(--sea);margin:4px 0 4px;quotes:"“" "”"}
+.step p{font-size:18px;line-height:1.5;margin:0}
+
+footer{background:var(--sea);color:#eef3ef;padding:44px 0 50px}
+footer h2{color:#fff;font-size:clamp(28px,4vw,38px)}
+footer .lab{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#f6c9ae;margin-bottom:8px}
+footer ol{list-style:none;display:grid;gap:8px;margin:16px 0 22px}
+footer li a{color:#fff;font-size:19px}
+footer li span{font-family:var(--mono);font-size:11px;color:#cfe0e1;margin-right:10px}
+footer .end{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#cfe0e1;border-top:1px solid #4f8592;padding-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:#fff}
+
+@media(max-width:760px){
+  body{font-size:19.5px}
+  .hero .w{padding-bottom:390px}
+  .open-q .wide{grid-template-columns:1fr;gap:20px}
+  .chain,.tellings,.arc-steps,.prec,.doors{grid-template-columns:1fr}
+  .attrs{grid-template-columns:1fr 1fr}
+  .fact{grid-template-columns:1fr;gap:2px}
+  .namecard{grid-template-columns:1fr}
+  .namecard .seal-col{flex-direction:row;justify-content:flex-start;border-right:0;border-bottom:1px solid var(--hair);padding:14px 16px}
+}
+@media(max-width:420px){.attrs{grid-template-columns:1fr}.stamp.s2{width:50px;height:84px;font-size:33px}.stamp.s4{width:84px;height:84px;font-size:31px}}
+@media(prefers-reduced-motion:no-preference){.wing{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-18px)}}}
+
+/* ---- this volume ---- */
+.hero.plain{min-height:0;border-bottom:0;background:linear-gradient(175deg,#f7f3ea 0%,#f1e9da 100%)}
+.hero.plain .w{padding:clamp(40px,7vw,76px) 0 34px}
+.strait{position:relative;overflow:hidden;background:linear-gradient(180deg,#a9cdd0 0%,#6aa3ac 45%,#2f7383 100%);padding:70px 0 74px;border-bottom:6px solid var(--cin)}
+.strait svg.land{position:absolute;left:0;width:100%;height:70px;pointer-events:none}
+.strait svg.land.t{top:0}.strait svg.land.b{bottom:0}
+.seals{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 20px;width:min(1100px,calc(100% - 28px));margin:auto}
+.seal{width:108px;height:108px;background:var(--h);color:#fff;display:grid;place-content:center;text-align:center;border-radius:6px;box-shadow:inset 0 0 0 3px var(--h),inset 0 0 0 5px rgba(255,255,255,.75),0 8px 16px rgba(10,40,48,.28);transform:rotate(var(--r,0deg));font-family:var(--display);font-weight:700;font-size:21px;line-height:1.05;text-decoration:none}
+.seal:hover{color:#fff;transform:rotate(0deg) translateY(-3px)}
+.seal small{display:block;font-family:var(--mono);font-weight:400;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:7px}
+.seal .sz{font-family:var(--seal);font-weight:400;font-size:30px;line-height:1}
+.seal.open{background:rgba(255,255,255,.08);border:2px dashed #fff;box-shadow:0 8px 16px rgba(10,40,48,.18)}
+.strait .cap{position:relative;z-index:2;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#f3f8f7;margin-top:22px}
+.glance{border-top:1px solid var(--hair);margin:18px 0 10px}
+.gl{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr) minmax(0,1.1fr) 96px;gap:14px;padding:13px 0;border-bottom:1px solid var(--hair);align-items:baseline;font-size:17.5px;line-height:1.4}
+.gl.hd{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);padding:8px 0}
+.gl .st{font-family:var(--display);font-weight:700;font-size:21px;color:var(--h)}
+.gl .stt{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:20px;background:var(--h);color:#fff;justify-self:start;white-space:nowrap}
+.gl .stt.o{background:transparent;color:var(--h);border:1px dashed var(--h)}
+.house{padding:60px 0 24px}
+.house-head{border-top:3px solid var(--h);padding-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;align-items:end}
+.hnum{font-family:var(--display);font-style:italic;font-size:clamp(54px,9vw,76px);line-height:.85;color:var(--h)}
+.street{font-family:var(--display);font-weight:900;font-size:clamp(40px,8vw,66px);line-height:1;letter-spacing:-.015em}
+.official{grid-column:1/-1;font-style:italic;font-size:clamp(20px,3vw,24px);color:var(--h);margin-top:8px}
+.hchips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+.hchip{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:20px;background:var(--paper2);color:var(--ink2)}
+.hchip.s{background:var(--h);color:#fff}
+.hook{font-family:var(--display);font-size:clamp(22px,3.4vw,28px);line-height:1.3;margin:18px 0 6px}
+.sub{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--h);margin:30px 0 8px}
+.tiers{border-top:1px solid var(--hair);margin:6px 0 10px}
+.trow{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--hair)}
+.trow .r{font-family:var(--display);font-style:italic;font-size:28px;color:var(--h);line-height:1}
+.trow .n{font-family:var(--display);font-weight:700;font-size:22px;line-height:1.2}
+.trow .n .zh{font-weight:700}
+.trow .m{font-size:18px;line-height:1.5;color:var(--ink2);margin-top:4px}
+.concerns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 18px}
+.cn{background:var(--card);border:1px solid var(--hair);border-top:3px solid var(--h);padding:14px 16px 4px}
+.cn b{display:block;font-family:var(--display);font-size:19.5px;line-height:1.25;margin-bottom:4px}
+.cn p{font-size:17px;line-height:1.5}
+.openl{background:var(--paper2);padding:12px 16px;font-size:17.5px;line-height:1.5;border-left:3px solid var(--h);margin:16px 0}
+.openl .k{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--h);margin-bottom:3px}
+.kora-box{border:2px dashed var(--h);padding:clamp(18px,4vw,30px);margin:18px 0;background:var(--card)}
+.bucket{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 18px}
+.bk{background:var(--paper);border:1px solid var(--hair);padding:14px 16px 4px}
+.bk .t{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--h);margin-bottom:4px}
+.bk b{display:block;font-family:var(--display);font-size:19px;line-height:1.25;margin-bottom:4px}
+.bk p{font-size:16.5px;line-height:1.5}
+.seedrow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:18px 0}
+.sd{flex:1 1 140px;background:var(--card);border:1px solid var(--hair);border-top:4px solid var(--h);padding:12px 14px}
+.sd b{display:block;font-family:var(--display);font-size:18px}
+.sd span{font-size:16px;line-height:1.4;color:var(--ink2)}
+.sd.o{border:1px dashed var(--h);border-top:4px dashed var(--h);background:transparent}
+.streets{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.sn{background:var(--card);border:1px solid var(--hair);border-left:4px solid var(--h);padding:12px 14px}
+.sn b{display:block;font-family:var(--display);font-size:21px}
+.sn i{display:block;font-size:16.5px;color:var(--ink2)}
+.sn span{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--h)}
+@media(max-width:760px){
+  .gl{grid-template-columns:1fr;gap:2px}.gl.hd{display:none}
+  .concerns,.bucket{grid-template-columns:1fr}
+  .seal{width:88px;height:88px;font-size:17px}.seal .sz{font-size:25px}
+}
+</style>
+</head>
+<body id="top">
+
+<nav class="mast" aria-label="Site navigation"><div class="wide"><a href="../../index.html">PMU / The Polymathic Universe</a><span>Book Two · World Building · Who</span></div></nav>
+
+<header class="hero plain">
+  <div class="w">
+    <div class="eyebrow">PMU · The Parallel Straits · Book Two</div>
+    <div class="label">World Building · Who</div>
+    <h1>Seven Minus One<span class="it">The names of the houses, six settled and one kept open</span></h1>
+    <p class="deck">They began as placeholders. Over a season of naming, six of the seven houses of the Straits found names with histories inside them: where they began, what they turned into, and what the city calls them on the street. The seventh, Kora, stays open on purpose, to hold the peoples and cultures still to come.</p>
+    <div class="byline"><span>Lin Wei × Claude</span><span>28 November 2026</span><span class="by">Claude</span></div>
+  </div>
+</header>
+
+<div class="strait" aria-label="The seven houses as seals along the strait">
+  <svg class="land t" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1200 V18 C1100 30 1040 52 940 44 C820 34 760 12 640 20 C520 28 470 56 340 50 C220 44 150 22 0 34 Z" fill="#f1e9da"/><path d="M0 34 C150 22 220 44 340 50 C470 56 520 28 640 20 C760 12 820 34 940 44 C1040 52 1100 30 1200 18" fill="none" stroke="#4e7d62" stroke-width="3"/></svg>
+  <div class="seals">
+    <a class="seal" href="#muara" style="--h:#4e7d62;--r:-3deg">Muara<small>TBP</small></a>
+    <a class="seal" href="#kedai" style="--h:#a7322a;--r:2deg"><span class="sz">兼济</span><small>the Kedai</small></a>
+    <a class="seal" href="#tki" style="--h:#7a6a4f;--r:-1deg">TKI<small>Toa Keng</small></a>
+    <a class="seal" href="#zirbad" style="--h:#5b4a8c;--r:3deg">Zirbad<small>Majma</small></a>
+    <a class="seal" href="#sund" style="--h:#2e5872;--r:-2deg">Sund<small>Högskola</small></a>
+    <a class="seal" href="#yachay" style="--h:#a8741c;--r:2deg">Yachay<small>Nine Rain</small></a>
+    <a class="seal open" href="#kora" style="--h:#8a3f62;--r:-2deg">Kora<small>open</small></a>
+  </div>
+  <div class="cap">Six seals cut · one left uncut</div>
+  <svg class="land b" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 H1200 V40 C1120 30 1060 52 960 56 C860 60 800 36 700 40 C600 44 560 62 450 58 C330 54 260 30 140 36 C80 40 40 52 0 50 Z" fill="#f1e9da"/></svg>
+</div>
+
+<section class="open-q"><div class="wide">
+  <div><blockquote>“They were placeholders. And how they have taken on more fidelity, and in some a life of their own!”</blockquote><cite>Lin Wei · 28 November 2026</cite></div>
+  <aside>“We are almost done! For all the school names in PMU! The only one left is KORA.” And then: <em>“I’m so happy and proud!”</em> This volume gathers the six names as they now stand, with the stories that made them, and sets out what the seventh is for.</aside>
+</div></section>
+
+<nav class="secnav" aria-label="In this volume"><div class="wide">
+  <a href="#glance">At a glance</a><a href="#muara">Muara</a><a href="#kedai">The Kedai</a><a href="#tki">TKI</a><a href="#zirbad">Zirbad</a><a href="#sund">Sund</a><a href="#yachay">Yachay</a><a href="#kora">Kora</a><a href="#across">Across the seven</a><a href="#reading">Marginalia</a><a href="#making">The making</a>
+</div></nav>
+
+<!-- ============ GLANCE ============ -->
+<section class="act" id="glance"><div class="w">
+  <div class="act-band"><span class="no">00 · The outcome first</span><span class="nm">The seven at a glance</span></div>
+  <div class="ch">
+    <h2>Six names, <em>one opening</em></h2>
+    <p class="big">Every house carries a charter that moves through three ages, and a name the whole city uses. The charter is kept by the house. The street name is kept by Salahit.</p>
+    <div class="glance">
+      <div class="gl hd"><span>On the street</span><span>Charter today</span><span>Roots</span><span>Status</span></div>
+      <div class="gl" style="--h:#4e7d62"><span class="st">Muara</span><span>Taman Budi Pusaka</span><span>Nusantara</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#a7322a"><span class="st">The Kedai</span><span><span class="zh">芳华通器南溟学宫</span></span><span>Chinese: Mohist × Confucian</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#7a6a4f"><span class="st">TKI · Toa Keng</span><span>Studium Semina · Dib Cova</span><span>Europe, excavated</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#5b4a8c"><span class="st">Zirbad</span><span>Majma Sangama Salahit</span><span>Arabic–Vedic</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#2e5872"><span class="st">Sund</span><span>Sunds Högskola</span><span>Nordic</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#a8741c"><span class="st">Yachay</span><span>Abya Yala Yachay</span><span>Abya Yala</span><span class="stt">Settled</span></div>
+      <div class="gl" style="--h:#8a3f62"><span class="st">Kora</span><span>Open</span><span>Africa at the centre, the unexplored at the edges</span><span class="stt o">Open</span></div>
+    </div>
+    <p style="font-size:18px;color:var(--ink2)">Records written before the Rethinking keep the names they were written with. Proposals made after it (such as those in volume 136) stand until a later decision replaces them, as the Kedai, TKI, Zirbad and Yachay lines now have.</p>
+  </div>
+</div></section>
+
+<!-- ============ MUARA ============ -->
+<section class="house" id="muara" style="--h:#4e7d62"><div class="w">
+  <div class="house-head"><div class="hnum">I</div><div class="street">Muara</div><div class="official">Taman Budi Pusaka · TBP · the Garden of Conduct and Heirloom</div></div>
+  <div class="hchips"><span class="hchip s">Settled 16 Nov 2026</span><span class="hchip">Nusantara</span><span class="hchip">Badge: Seraya</span><span class="hchip">Head: Guru</span></div>
+  <p class="hook">The oldest house on the Straits, and the only one whose real name nobody uses.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n">Pertapaan Budi Pusaka</div><div class="m">The hermitage. A forest retreat for contemplation, observation and concentrated practice.</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n">Balai Budi Pusaka</div><div class="m">The hall. Assembly and exchange: the moment inward knowledge walks into public life.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n">Taman Budi Pusaka</div><div class="m">The garden. Living, cultivated and open. <em>Budi</em> joins intellect to conduct and kindness; <em>pusaka</em> is what one inherits. Widya asks what you know. Budi asks what kind of person your knowing makes you.</div></div></div>
+    <div class="trow"><span class="r">✦</span><div><div class="n">Muara · on the street</div><div class="m">The river mouth: simply where the school stands. Official in no document, known to everyone.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>Salahit was a scholarly centre as much as a port, and Muara is why. Before there were any other houses, peoples from the hinterland came down the rivers to trade on neutral ground, in goods and in things you can't hold. Spiritual leaders came to withdraw from the world for a season. Around them grew an exchange of farming practice, and at its heart a seed vault: the house's most precious commodity, before spices, crafts, woodwork and metalwork. Everyone came to trade for seeds, even those who had no interest in the retreat. It was a Davos with mangroves.</p>
+  <p>Over the generations the learning turned secular and ecological. The house kept its words purely Nusantaran, with no imported institutional labels, and kept Seraya, the great mass-flowering tree, on its badge. When TKI's quarry proved a better place to store seed, Muara became the living library and TKI the vault.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Conduct joined to knowing</b><p><em>Budi</em> and <em>hutang budi</em>: what you know, what you owe, and how gratitude binds teacher and student.</p></div>
+    <div class="cn"><b>Keeping things alive</b><p>The living seed library; a direct relationship with plants, more than with animals.</p></div>
+    <div class="cn"><b>Land and ecology</b><p>The house leads in ecology and land management, and later in grown houses, light-harvesting and carbon sinks.</p></div>
+    <div class="cn"><b>Inheritance that improves</b><p>A <em>pusaka</em> received, lived with, and made better rather than merely repeated.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>A Straits Lontara script for the house (the <em>titik sudut</em> corner-dots system), and how Bugis culture grew influential enough to reach the Straits.</div>
+</div></section>
+
+<!-- ============ KEDAI ============ -->
+<section class="house" id="kedai" style="--h:#a7322a"><div class="w">
+  <div class="house-head"><div class="hnum">II</div><div class="street">The Kedai</div><div class="official"><span class="zh">芳华通器南溟学宫</span> · formerly Lan Fang</div></div>
+  <div class="hchips"><span class="hchip s">Settled 28 Nov 2026</span><span class="hchip">Chinese · Mohist × Confucian</span><span class="hchip">The founding five</span><span class="hchip">Instrument: the brush</span></div>
+  <p class="hook">It began as a shop doing four trades under one signboard, and the shop is still at its heart.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n"><span class="zh">兼记</span> · Common Shop</div><div class="m">The business: maritime <span class="zh">镖局</span>, <span class="zh">制造局</span>, midwifery and <span class="zh">药膳</span> kitchen. <span class="zh">兼</span> stands where a shop's surname should be. It puns on <span class="zh">奸计</span>, a scheme in everyone's face.</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n"><span class="zh">兼济书院</span></div><div class="m">The apprenticeship. Same sound, <em>jiānjì</em>, deeper characters: Mozi's <span class="zh">兼</span> and Mencius's <span class="zh">兼济天下</span>.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n"><span class="zh">芳华通器南溟学宫</span></div><div class="m">The institution, for the revitalisation of the <span class="zh">华族</span>. <span class="zh">通器</span>: vessels that let things pass through. <span class="zh">南溟</span>: Zhuangzi's southern sea, where the great fish becomes the great bird.</div></div></div>
+    <div class="trow"><span class="r">✦</span><div><div class="n">The Kedai · on the street, for now</div><div class="m">The shop on the corner that everyone uses, the Straits' universally accessible node. A word that already passed from Tamil into Malay into the whole city's mouth.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>Two Mohist-trained men, <span class="zh">慕容非</span> (Fei, the brawler-physician of <span class="zh">非也非也</span>) and <span class="zh">沈纷歧</span> (Fenqi, born <span class="zh">沈括</span>, renamed for da Vinci), eloped with royal twins, <span class="zh">公孙霞</span> and <span class="zh">公孙雪</span>, raised on the Confucian classics. They fled the empire to Salahit, a theme park of alternative possibilities. Their maritime escort house, workshop and the sisters' birthing rooms and kitchens grew under one signboard. The financier <span class="zh">郭桑熙</span>, estranged from the Lanfang Republic, unmarried and childless, persuaded them to start a school. The husbands went on adventures; the sisters built the institution.</p>
+  <p>Xia became Salahit's <span class="zh">女侠</span>, the woman who stopped an imperial armada at the landing. Xue ran her mischief across seasons, like experiments. Sangxi funded half the city in secret, and spoiled every child in the family.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Making, healing, fighting as crafts</b><p>Engineering and <span class="zh">机关</span>, Chinese medicine, and martial arts of redirection and meridian strikes.</p></div>
+    <div class="cn"><b>Safe passage</b><p>Escorting goods, delivering lives, holding medicine in a dose, making the seed chain's containers.</p></div>
+    <div class="cn"><b>A people revitalised</b><p>The flourishing of the <span class="zh">华族</span> far from the court, in the southern sea.</p></div>
+    <div class="cn"><b>Clear of the court</b><p>A house of the <span class="zh">江湖</span>: it keeps out of governance as a field of study.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>The street name is the Kedai for now. Also open: what the empire wanted back, and the children of the founders. Full telling in <a href="146%20Lan%20Fang%20Revisited%20-%20The%20Founding%20Five.html">Lan Fang, Revisited · The Founding Five</a>.</div>
+</div></section>
+
+<!-- ============ TKI ============ -->
+<section class="house" id="tki" style="--h:#7a6a4f"><div class="w">
+  <div class="house-head"><div class="hnum">III</div><div class="street">TKI</div><div class="official">Toa Keng · Studium Semina · Dib Cova</div></div>
+  <div class="hchips"><span class="hchip s">Settled 27 Nov 2026</span><span class="hchip">Europe, excavated</span><span class="hchip">Site: the old quarry</span><span class="hchip">Head: Headmaster</span></div>
+  <p class="hook">A Latin charter that moss rewrote, in a school that lives in a hole in the ground.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n">Studium Seminarium</div><div class="m">The founding charter, in the Latin every European guest could share and none owned. <em>Seminarium</em> is a seed-bed, a nursery: seeds of grain and seeds of knowledge.</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n">Studium Semina · Dib Cova</div><div class="m">The carved <em>-rium</em> weathered under moss and nobody repaired it; a founder fond of a southern academic pidgin said <em>Semina</em> anyway, and Straits mouths found <em>-rium</em> hard. <em>Dib Cova</em> (the dibble, the planting stick, and the hollow) is the founding logic, spoken of fondly and synonymous with the school.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n">TKI</div><div class="m">The modern name. The reconciliation of the European tongues inside it is left unresolved, for a while.</div></div></div>
+    <div class="trow"><span class="r">✦</span><div><div class="n">Toa Keng · on the street</div><div class="m">Hokkien <span class="zh">大坑</span>, the big pit: the quarry the house stands in, and the holes seeds are planted in. Its vaults are the Dibble Halls, each named for "planting hole" in a different language.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>When the great consortium pushed the European powers back, they stayed on the Straits as traders and never as conquerors. Their many interests (lens-grinders, clerks, merchants, notaries) gathered in one house, at the edge of the city, in an old quarry. The quarry proved the best seed store on the Straits, so TKI keeps the vaults while Muara keeps the living library.</p>
+  <p>Europe was the hardest culture to make strange, because it is so familiar. TKI keeps its centre familiar and lets its edges run rough: an excavation, uncovering the older layers of European identity beneath the classical surface. Its axiomatic thought is subtractive: carving out, excavating, uncovering, the way a column is made by taking stone away, or Petra is cut from a cliff.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Measure and fair procedure</b><p>Standards, referees and law. A Toa Keng referee who senses unfairness grows angry and powerful, and immobilises people through the constraints of law rather than destruction.</p></div>
+    <div class="cn"><b>Optics</b><p>Telescopes, microscopes, lenses sold to Zirbad. The best archers and snipers on the Straits.</p></div>
+    <div class="cn"><b>Subtraction as thought</b><p>Knowing by uncovering: excavation, carving, taking away.</p></div>
+    <div class="cn"><b>Measurement, resisted</b><p>The other houses push back on its drive to quantify. Boundaries stay fluid, never final.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>The reconciled third name; why the quarry was first dug (granite?); how much strangeness the edges hold, without TKI becoming the default Westphalian reading.</div>
+</div></section>
+
+<!-- ============ ZIRBAD ============ -->
+<section class="house" id="zirbad" style="--h:#5b4a8c"><div class="w">
+  <div class="house-head"><div class="hnum">IV</div><div class="street">Zirbad</div><div class="official">Majma Sangama Salahit · Majmaʿ Saṅgama Salahit</div></div>
+  <div class="hchips"><span class="hchip s">Settled 24 Nov 2026</span><span class="hchip">Arabic–Vedic</span><span class="hchip">Instrument: the astrolabe</span><span class="hchip">Formerly Al-Merikani</span></div>
+  <p class="hook">“No Merikani — Zirbad!” A house named for the place the winds blow over.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n">Vihara Salahit · Vihāra</div><div class="m">The founding outpost: a dwelling for trading and learning on the Straits.</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n">Asrama Zirbad · Āśrama Zīrbād</div><div class="m">The inward turn. <em>Zīr-bād</em> is Persian for "below the winds", the sailors' name for the lands of Southeast Asia, which Malay remembers as <em>negeri di bawah angin</em>.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n">Majma Sangama Salahit</div><div class="m">The outward embrace. <em>Majmaʿ</em>, the Arabic gathering-place, the word for where two seas meet; <em>saṅgama</em>, the Sanskrit confluence. Two languages naming the same meeting of waters.</div></div></div>
+    <div class="trow"><span class="r">✦</span><div><div class="n">Zirbad · on the street</div><div class="m">Short, easy, and full of wind.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>Zirbad began as an intentional outpost for trading and learning. It turned inward for a long season, then outward again: an embrace of its own Arabic and Vedic origins, of the other houses, and a geographic opening across cultures. In this world there were no Majapahit and no Srivijaya, and the archipelago grew its own cultures; Zirbad arrived as a guest that learned to belong.</p>
+  <p>The Arabic side studies truths. The Vedic side treats ritual and performance as operators of reality: evidence by behaviour, time and space made precise by rite, rituals as performed copies of axiomatic relationships. Together they make Zirbad the school of the body as movement, of knowledge that lives in the body.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Truth and enactment</b><p>What is so, and what a performed act makes so.</p></div>
+    <div class="cn"><b>The ledger</b><p>The best business schools on the Straits; the seed ledger; later, a magical ledger in which relationships are the city's equity.</p></div>
+    <div class="cn"><b>The body as knowledge</b><p>Movement, gesture, embodied precision.</p></div>
+    <div class="cn"><b>Duels by agreement</b><p>Conditions agreed beforehand, sometimes unspoken, sometimes psychological, often baffling to outsiders.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>Testing the names with Malay and Indian friends; the Buddhist echo of <em>vihāra</em> is accepted for now. Full telling in volume 142, <a href="142%20Zirbad%20-%20Names%2C%20Masterplan%2C%20Observatory.html"><em>Zirbad · Names, Masterplan, Observatory</em></a>; the real lineages in volume 143, <a href="../4%20To%20Further%20Investigate/143%20The%20Layered%20Subcontinent.html"><em>The Layered Subcontinent</em></a>.</div>
+</div></section>
+
+<!-- ============ SUND ============ -->
+<section class="house" id="sund" style="--h:#2e5872"><div class="w">
+  <div class="house-head"><div class="hnum">V</div><div class="street">Sund</div><div class="official">Sunds Högskola · the High School of the Sound</div></div>
+  <div class="hchips"><span class="hchip s">Settled</span><span class="hchip">Nordic</span><span class="hchip">Instrument: the carabiner</span><span class="hchip">Head: Rector</span></div>
+  <p class="hook">The one European house that was allowed to stay, named by the city after the water it stands on.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n">Sundfélag</div><div class="m">The fellowship. An Old Norse <em>félag</em> is a partnership in which members lay their goods together, the root of the English "fellow".</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n">Sundvarvet</div><div class="m">The yard. The school grew at the slipway, among heat, iron and rope.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n">Sunds Högskola</div><div class="m">The modern technical school, fitting the most modern of the seven.</div></div></div>
+    <div class="trow"><span class="r">✦</span><div><div class="n">Sund · on the street</div><div class="m"><em>Sund</em> means strait. Nordic sailors knew what a strait was worth; the city gave the word back to them.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>When the consortium pushed Europe's powers back from the Straits, one Nordic company was allowed to remain. It built ships, then a yard, then a school, around 1820. It learned the guara centreboard from Wayra of Yachay, and today Sund ships carry seed home for every house.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Joining</b><p>Links, bonds and linkage. Every house can join things; Sund does it better and at lower cost.</p></div>
+    <div class="cn"><b>Heat and metal</b><p>The fire of the forge and the regulation of heat.</p></div>
+    <div class="cn"><b>The yard</b><p>Shipbuilding as the house's first school and its lasting pride.</p></div>
+    <div class="cn"><b>Being modern</b><p>The most modern of the seven, at ease with the new.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>The charter line carries over from volume 136 and hasn't been revisited since. Sund is the one house whose names came easily.</div>
+</div></section>
+
+<!-- ============ YACHAY ============ -->
+<section class="house" id="yachay" style="--h:#a8741c"><div class="w">
+  <div class="house-head"><div class="hnum">VI</div><div class="street">Yachay</div><div class="official">Abya Yala Yachay · formerly Nine Rain</div></div>
+  <div class="hchips"><span class="hchip s">Settled 27 Nov 2026</span><span class="hchip">Abya Yala</span><span class="hchip">W · X · Y · Z</span><span class="hchip">Nye'e Ypy</span></div>
+  <p class="hook">Three pilgrims crossed an ocean looking for a cure, and found a school instead.</p>
+
+  <div class="sub">The three names</div>
+  <div class="tiers">
+    <div class="trow"><span class="r">I</span><div><div class="n">Yachaywasi</div><div class="m">The house of knowing, in Quechua. Everyday name: Yachay.</div></div></div>
+    <div class="trow"><span class="r">II</span><div><div class="n">Bolon Kawak · Nine Rain</div><div class="m">The inward turn. Maya for nine and the storm-rain day: the name Salahit knew the house by for generations.</div></div></div>
+    <div class="trow"><span class="r">III</span><div><div class="n">Abya Yala Yachay</div><div class="m">The outward embrace. <em>Abya Yala</em> is the Guna name for the whole continent, and Y was raised Guna.</div></div></div>
+  </div>
+
+  <div class="sub">Origin</div>
+  <p>Three pilgrims went looking for a cure for their honoured queen mother, for the king consort, and for the salvation of their civilisation. It was a <span class="zh">西天取经</span> of the other hemisphere, after the Tlillan Tlapallan pilgrims. <b>W</b>, Wayra, was a Manteño navigator of balsa rafts. <b>X</b>, Ix, was the last Maya scribe of the burning library, who wrote nothing on the voyage. <b>Y</b> was a Guna-raised linguist, musical mimic and diplomat who could not bear deception. Near death off Sulawesi, they were given a ship by the Bugis, along with an invitation in Lontara to Salahit.</p>
+  <p>They stayed for years while the houses crowdsourced their needs. W and X sailed home with seeds and half-cures, each side carrying half, and the cures saved Abya Yala. Y stayed, rotated through every house, and was voted head of the council for disputes and diplomacy, the most neutral person in the city. Chinese communities call him <span class="zh">易</span>: <span class="zh">无易难平</span>. The queen mother died. The aged king consort, Z, sailed back with W and X in a great fleet that laid a chain of halfway houses across the Pacific, thanked every house in person, and is remembered as the old man sunbathing on the quay. Yachay was built partly from the timbers of his ships. He died soon after it opened. W and X spent their last years at Salahit.</p>
+  <p>Y's programme for gifted children, Nye'e Ypy, gave its students the courage, sensitivity and creativity to challenge reality "in the W, X, Y way". They were the ones who later pierced the Veil.</p>
+
+  <div class="sub">What the house cares about</div>
+  <div class="concerns">
+    <div class="cn"><b>Weather and water</b><p>Moisture, great stones, friction and its absence.</p></div>
+    <div class="cn"><b>Transplanting</b><p>Moving life across climates and altitudes; vertical farms on bamboo scaffolds around giant tropical trees.</p></div>
+    <div class="cn"><b>The gifted</b><p>Neurodivergent minds across cultures, and how the public sees them.</p></div>
+    <div class="cn"><b>Neutral ground</b><p>Mediation, diplomacy, and finding middle ground among philosophies.</p></div>
+  </div>
+  <div class="openl"><span class="k">Still in motion</span>Y's true name; Z's full name; what X's script actually looks like when carved in stone.</div>
+</div></section>
+
+<!-- ============ KORA ============ -->
+<section class="house" id="kora" style="--h:#8a3f62"><div class="w">
+  <div class="house-head"><div class="hnum">VII</div><div class="street">Kora</div><div class="official">The open house · charter not yet written</div></div>
+  <div class="hchips"><span class="hchip s" style="background:transparent;color:var(--h);border:1px dashed var(--h)">Open</span><span class="hchip">Africa at the centre</span><span class="hchip">Sound and voice</span><span class="hchip">Formerly Sané-Kora</span></div>
+  <p class="hook">You hear the house before you see it. Its name is the one still being sung.</p>
+
+  <div class="sub">What is already known</div>
+  <div class="concerns">
+    <div class="cn"><b>Sound and vibration</b><p>Telegraphs, music-encoded phonic devices: the house's artefacts carry what can be heard.</p></div>
+    <div class="cn"><b>The voice as instrument</b><p>The voice is the best instrument; musical instruments are for those without the perfect voice. Many refuse instruments altogether.</p></div>
+    <div class="cn"><b>Fighting by song</b><p>Duels like a rap battle or a sing-off: less flamboyant than the others, and more deadly.</p></div>
+    <div class="cn"><b>The mind</b><p><span class="zh">鬼谷子</span> teaches here: a deep jeli without the singing, who governs disciplines by their outcomes. X learned from Kora singing's sonic and tonal structures.</p></div>
+  </div>
+  <div class="openl"><span class="k">A candidate lineage, kept</span>Volume 136 proposed a Mande charter: Sané Ton (a sworn association of peers) → Sané Blon (the vestibule where visitors are received and disputes settled) → Sané Blonba (the great vestibule). It stays on the table as one strand among many.</div>
+
+  <div class="kora-box">
+    <div class="sub" style="margin-top:0">The purpose of the open house</div>
+    <p class="big">Kora is where the cultures, peoples and variables the other six houses haven't reached will gather. Africa stays at its centre. Its edges stay open.</p>
+    <p>To keep that breadth from reading as "everything else", the bucket needs a principle that makes openness its identity. Kora already has one: <b>what is carried in the voice.</b> Knowledge that lives in song, chant, recitation and memory before it lives on paper. Anything that arrives on the Straits carried that way finds its home in Kora.</p>
+    <div class="sub">Peoples and traditions waiting at its door</div>
+    <div class="bucket">
+      <div class="bk"><div class="t">West Africa</div><b>The jeli and the word-hall</b><p>Griots who hold genealogies and epics in song; the Mande <em>blon</em> where disputes are spoken out.</p></div>
+      <div class="bk"><div class="t">The Swahili coast</div><b>Ports that face the Straits</b><p>Monsoon trade cities, the <em>duka</em> on every corner, and a language built from many shores.</p></div>
+      <div class="bk"><div class="t">An anomaly</div><b>Madagascar speaks Borneo</b><p>Malagasy is closest to Ma'anyan, a language of southern Borneo: an African island whose speech came from the Straits' own waters, across the whole Indian Ocean.</p></div>
+      <div class="bk"><div class="t">The Ethiopian highlands</div><b>An old script, an old chant</b><p>Ge'ez letters and a liturgical chant system with its own notation.</p></div>
+      <div class="bk"><div class="t">Stone and gold</div><b>Great Zimbabwe, the Akan</b><p>Dry-stone cities; brass gold-weights and adinkra cloth that carry proverbs as shapes.</p></div>
+      <div class="bk"><div class="t">Sahara and Sahel</div><b>Tifinagh and the caravan</b><p>An alphabet kept alive by women, and desert navigation by stars and song.</p></div>
+      <div class="bk"><div class="t">Beyond Africa · Australia</div><b>Songlines</b><p>Maps sung across a continent: the clearest case of land remembered in voice.</p></div>
+      <div class="bk"><div class="t">Beyond Africa · the north</div><b>Steppe, Siberia, the Arctic</b><p>Throat-singing, epic reciters, and the Evenki, on whose land PMU's Flash fell in 1908.</p></div>
+      <div class="bk"><div class="t">Beyond Africa · the ocean</div><b>Navigators' chants</b><p>Pacific wayfinding held in chant, already touching Yachay's halfway houses.</p></div>
+      <div class="bk"><div class="t">Merchant peoples of the Straits</div><b>The ones without a house</b><p>Diaspora traders who came to every port and built no school of their own. Yet.</p></div>
+    </div>
+    <div class="sub">A possibility for the charter</div>
+    <p>Kora's charter could be the only one on the Straits that is never carved: a song that gains a verse each time a new people joins the house. The other six have three names in three ages. Kora has one name, sung longer every generation.</p>
+  </div>
+  <div class="openl"><span class="k">Still open</span>Founders and founding story; head title; whether Kora keeps three ages or one growing song; the house's place in the seed chain. Lineage material is being gathered with Gemini and GPT.</div>
+</div></section>
+
+<!-- ============ ACROSS ============ -->
+<section class="act" id="across"><div class="w">
+  <div class="act-band"><span class="no">Across the seven</span><span class="nm">How the names fit together</span></div>
+  <div class="ch">
+    <h2>What the city <em>calls</em> them</h2>
+    <p>Salahit has no single naming habit. It names houses by where they stand, what they do, which way the wind blows and what they sound like.</p>
+    <div class="streets">
+      <div class="sn" style="--h:#4e7d62"><span>A place</span><b>Muara</b><i>the river mouth</i></div>
+      <div class="sn" style="--h:#a7322a"><span>A practice</span><b>The Kedai</b><i>the shop everyone uses</i></div>
+      <div class="sn" style="--h:#7a6a4f"><span>A place</span><b>Toa Keng</b><i>the big pit</i></div>
+      <div class="sn" style="--h:#5b4a8c"><span>A direction</span><b>Zirbad</b><i>below the winds</i></div>
+      <div class="sn" style="--h:#2e5872"><span>A place</span><b>Sund</b><i>the strait</i></div>
+      <div class="sn" style="--h:#a8741c"><span>A practice</span><b>Yachay</b><i>knowing</i></div>
+      <div class="sn" style="--h:#8a3f62"><span>A sound</span><b>Kora</b><i>the harp you hear first</i></div>
+    </div>
+
+    <h3>The seed chain</h3>
+    <p>Seeds are the thread that ties the houses together, and every settled house now has its link.</p>
+    <div class="seedrow">
+      <div class="sd" style="--h:#4e7d62"><b>Muara</b><span>the living library</span></div>
+      <div class="sd" style="--h:#7a6a4f"><b>TKI</b><span>the vaults in the quarry</span></div>
+      <div class="sd" style="--h:#5b4a8c"><b>Zirbad</b><span>the ledger</span></div>
+      <div class="sd" style="--h:#a8741c"><b>Yachay</b><span>transplanting across climates</span></div>
+      <div class="sd" style="--h:#a7322a"><b>The Kedai</b><span>the containers</span></div>
+      <div class="sd" style="--h:#2e5872"><b>Sund</b><span>the ships home</span></div>
+      <div class="sd o" style="--h:#8a3f62"><b>Kora</b><span>perhaps the songs that remember when to plant</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ MARGINALIA ============ -->
+<section class="margin" id="reading"><div class="w">
+  <div class="act-band" style="margin-top:50px"><span class="no">Marginalia</span><span class="nm">Claude's notes</span></div>
+  <div class="mnote"><div class="t">Note 1 · Each house was named the way it thinks</div><h3>The names behave like their owners</h3>
+    <p>TKI, the house of subtraction, had its name worn down by moss: time excavated the charter. The Kedai, the house of vessels, kept its sound and changed its contents. Muara, the house of living things, grew a street name of its own that outlived the official one. Zirbad, the house of meeting, is named for a direction others gave it, and its final name says "confluence" in two languages at once. Yachay, the house of travellers, names itself by a day in the calendar and then by a whole continent. In each case the naming followed the house's own logic, which may be the best sign the names are right.</p>
+  </div>
+  <div class="mnote"><div class="t">Note 2 · Water</div><h3>A city that names by its water</h3>
+    <p>River mouth, strait, a pit dug in stone and filled by rain, a confluence, the southern sea, nine rains. Six of the seven houses carry water somewhere in their names. Kora carries sound, which also travels in waves.</p>
+  </div>
+  <div class="mnote"><div class="t">Note 3 · The hard part, plainly</div><h3>An open bucket needs a centre</h3>
+    <p>A house that holds "the rest of the world" can easily end up reading as the leftover, and Africa has spent too long cast as the world's leftover. The answer is already in the house: give Kora a principle (the voice) and a centre (Africa), and let its breadth come from that, never from being whatever is left over.</p>
+  </div>
+</div></section>
+
+<!-- ============ MAKING ============ -->
+<section class="making" id="making"><div class="w">
+  <div class="act-band"><span class="no">Coda</span><span class="nm">How the names settled</span></div>
+  <p style="margin-top:16px">A season of naming, in the order it happened.</p>
+  <div class="trail">
+    <div class="step"><div class="t">26 October 2026</div><q>Lan Fang, in hanyu pinyin.</q><p>The Chinese house's first settled name, replacing Lan Fong, Lam Keng and Jit Sin.</p></div>
+    <div class="step"><div class="t">29 October 2026 · The Rethinking</div><q>Records before the annex stay as they are.</q><p>The second naming becomes the dividing line: from here on, names may shift and each period keeps its own.</p></div>
+    <div class="step"><div class="t">16 November 2026</div><q>No Arab nor western influences. Just nusantara.</q><p>Taman Budi Pusaka, with Muara as the name everyone uses and Seraya on the badge. The same day, volume 136 proposed charter lines for all seven.</p></div>
+    <div class="step"><div class="t">24 November 2026</div><q>No Merikani — Zirbad!</q><p>Vihara Salahit → Asrama Zirbad → Majma Sangama Salahit.</p></div>
+    <div class="step"><div class="t">25–27 November 2026</div><q>W, X, Y and Z.</q><p>Yachaywasi → Bolon Kawak → Abya Yala Yachay, and the pilgrims' story.</p></div>
+    <div class="step"><div class="t">27 November 2026</div><q>Some resolution.</q><p>Studium Seminarium weathers into Studium Semina; Dib Cova; TKI; the quarry.</p></div>
+    <div class="step"><div class="t">28 November 2026</div><q>That’s it! We have it!</q><p><span class="zh">兼记</span> → <span class="zh">兼济书院</span> → <span class="zh">芳华通器南溟学宫</span>, and the Kedai on the street.</p></div>
+    <div class="step"><div class="t">Next</div><q>The only one left is KORA.</q><p>The open house.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <div class="lab">Related volumes</div>
+  <h2>The naming record</h2>
+  <ol>
+    <li><span>146</span><a href="146%20Lan%20Fang%20Revisited%20-%20The%20Founding%20Five.html">Lan Fang, Revisited · The Founding Five</a></li>
+    <li><span>136</span><a href="136%20The%20Names%20of%20the%20Seven.html">The Names of the Seven</a></li>
+    <li><span>135</span><a href="135%20What%20the%20World%20Calls%20Them.html">What the World Calls Them</a></li>
+    <li><span>134</span><a href="134%20The%20Name%20at%20the%20River%20Mouth.html">The Name at the River Mouth</a></li>
+    <li><span>74</span><a href="74%20The%20Second%20Naming.html">The Second Naming</a></li>
+    <li><span>68</span><a href="68%20Lan%20Fang%20-%20The%20Naming%20Settlement.html">Lan Fang · The Naming Settlement</a></li>
+  </ol>
+  <div class="end"><span>PMU · The Parallel Straits · World Building · Who</span><span><a href="../../index.html">Back to the index</a> · <a href="#top">Top ↑</a></span></div>
+</div></footer>
+
+<script data-goatcounter="https://linwei.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
